@@ -1,0 +1,10 @@
+[2025-11-29T17:11:29.491Z] GET /joyas?limits=3&page=2&order_by=stock_ASC
+[2025-11-29T17:12:04.472Z] GET /joyas?limits=3&page=2&order_by=stock_ASC
+[2025-11-29T17:12:21.204Z] GET /joyas?limits=3&page=2&order_by=stock_ASC
+[2025-11-29T17:12:36.346Z] GET /joyas/filtros
+[2025-11-29T17:13:06.381Z] GET /joyas/filtros
+[2025-11-29T17:13:39.869Z] GET /joyas/filtros?
+[2025-11-29T17:13:43.111Z] GET /favicon.ico
+[2025-11-29T17:14:17.985Z] GET /joyas?limits=3&page=2&order_by=stock_ASC
+[2025-11-29T17:14:44.646Z] GET /joyas/filtros?precio_min=25000&precio_max=30000&categoria=aros&metal=plata
+[2025-11-29T17:14:46.033Z] GET /joyas?limits=3&page=2&order_by=stock_ASC
